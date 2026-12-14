@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 # Newt
 
@@ -201,4 +201,4 @@
 
 <sub>霍格沃茨魔法学校 · 拉文克劳塔楼 · 学生档案 RS-28-5295-c0a80401</sub>
 
-</div>
+</div> -->
